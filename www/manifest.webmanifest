@@ -1,0 +1,9 @@
+{
+  "name": "HexIsle \u2014 Spaced Repetition Archipelago",
+  "short_name": "HexIsle",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#071426",
+  "theme_color": "#071426",
+  "orientation": "portrait"
+}

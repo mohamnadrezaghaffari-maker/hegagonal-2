@@ -1,0 +1,12 @@
+{
+  "appId": "com.hexisle.flashcards",
+  "appName": "HexIsle",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#071426",
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}
